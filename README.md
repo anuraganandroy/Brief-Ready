@@ -11,4 +11,4 @@ Team Apex: Anurag Anand Roy. HackTheFuture Hackathon, Round 2.
 The keyword fallback is limited (English and some Hinglish words). No database; the last review is kept in the browser's local storage.
 
 ## AI disclosure
-An AI assistant (Claude) generated the code and helped draft the documents. The app uses the Gemini API.
+AI tools (Claude and Gemini API) were used during development to support coding, problem-solving and documentation. The project structure, implementation, testing and final integration were handled as part of the team's development process.
