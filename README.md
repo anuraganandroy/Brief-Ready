@@ -1,7 +1,11 @@
 # BriefReady
 Turns a pasted project request into an editable brief: Confirmed, Unclear and Missing points, quoted evidence, checklist and client questions.
 
-Team Apex: Anurag Anand Roy. HackTheFuture Hackathon, Round 2.
+Team Apex: Anurag Anand Roy. 
+HackTheFuture Hackathon, Round 2.
+
+## The Documentation of BriefReady
+| https://drive.google.com/file/d/1wS6a8pjooVW8DXCNrPlafe01MacwgF8V/view |
 
 ## How it works
 - `index.html`: interface, quote check and keyword-based fallback
