@@ -54,9 +54,9 @@ else if(!o.quote||!norm(source).includes(norm(o.quote))){o.status='Unclear';o.qu
 return o})}
 async function review(){source=$('src').value.trim();if(!source){$('note').textContent='Paste a request first.';return}
 $('go').disabled=$('update').disabled=true;$('note').textContent='Reviewing…';
-try{const r=await fetch('api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:source}),signal:AbortSignal.timeout(12000)});
- if(!r.ok)throw 0;items=verify((await r.json()).items);$('note').textContent='Reviewed with AI. Quotes checked against your text. Please check each point.'}
-catch(e){items=verify(rules(source));$('note').textContent='AI is unavailable, so a basic keyword check was used. Please check each point.'}
+try{const r=await fetch('api/review',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:source}),signal:AbortSignal.timeout(50000)});
+ if(!r.ok)throw new Error((await r.json().catch(()=>({}))).error||'Server error '+r.status);items=verify((await r.json()).items);$('note').textContent='Reviewed with AI. Quotes checked against your text. Please check each point.'}
+catch(e){items=verify(rules(source));$('note').textContent='AI is unavailable, so a basic keyword check was used. Please check each point. (Reason: '+e.message+')'}
 $('go').disabled=$('update').disabled=false;draw()}
 function el(tag,props){return Object.assign(document.createElement(tag),props)}
 function draw(){$('out').hidden=false;const o=$('orig');o.textContent='';
