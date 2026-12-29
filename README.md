@@ -6,7 +6,7 @@ Team Apex: Anurag Anand Roy. HackTheFuture Hackathon, Round 2.
 ## How it works
 - `index.html`: interface, quote check and keyword-based fallback
 - `api/review.js`: Vercel function that calls the Gemini API
-- Environment variables: `GEMINI_API_KEY`, optional `GEMINI_MODEL`
+- Environment variables: `GEMINI_API_KEY`
 
 The keyword fallback is limited (English and some Hinglish words). No database; the last review is kept in the browser's local storage.
 
